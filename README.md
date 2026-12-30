@@ -8,6 +8,7 @@ Applied Machine Learning, Natural Language Processing (NLP), Credit Risk Modelin
 
 ### 1. Credit Risk Machine Learning Models (`MACHINE LEARNING MODELS/`)
 End-to-end binary classification pipeline predicting loan default risk on an imbalanced dataset (`13,033` test samples).
+* **Models Evaluated:** LINEAR REGRESSION
 * **Models Evaluated:** Decision Tree / Random Forest, SVM, Logistic Regression, and KNN.
 * **Best Result:** Tree-based models achieved **0.87 Accuracy**, **0.70 Class 1 F1-Score**, and **0.82 Balanced Accuracy**.
 * **Tech Stack:** Python, Scikit-Learn, Pandas, NumPy,seaborn
